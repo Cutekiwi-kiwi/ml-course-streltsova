@@ -1,0 +1,37 @@
+{
+  "linear_regression": {
+    "rmse_log": 0.139,
+    "mae_log": 0.0942,
+    "r2_log": 0.8855,
+    "rmse_real": 22308,
+    "train_time_sec": 0.065
+  },
+  "ridge": {
+    "alpha": 1.0,
+    "rmse_log": 0.1331,
+    "mae_log": 0.092,
+    "r2_log": 0.895,
+    "rmse_real": 21771,
+    "train_time_sec": 0.022
+  },
+  "lasso": {
+    "alpha": 0.0005,
+    "rmse_log": 0.1277,
+    "mae_log": 0.088,
+    "r2_log": 0.9033,
+    "rmse_real": 21128,
+    "train_time_sec": 0.284,
+    "n_features_selected": 206,
+    "n_features_dropped": 61
+  },
+  "elasticnet": {
+    "alpha": 0.001,
+    "l1_ratio": 0.5,
+    "rmse_log": 0.1279,
+    "mae_log": 0.0881,
+    "r2_log": 0.903,
+    "rmse_real": 21141,
+    "train_time_sec": 0.175
+  },
+  "best_model": "Lasso"
+}
